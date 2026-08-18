@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T06:56:00Z",
+  "_captured_run_id": "r_db57de59789b4b56881d5c88af222ff3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $enrAB defined (4 ranges).",
+    "NOTE: FORMAT $dualstat defined (7 ranges).",
+    "NOTE: FORMAT $lis defined (7 ranges).",
+    "NOTE: Wrote work.synth_bene_status (12 rows, 6 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

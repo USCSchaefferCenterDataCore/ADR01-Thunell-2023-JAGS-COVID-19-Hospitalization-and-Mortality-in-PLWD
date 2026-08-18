@@ -1,0 +1,9 @@
+COVID+/PLWD covariate summary by race (synthetic sample, rr_covariate_tables.sas shape)
+
+  Obs  race_bg  _FREQ_  female_Sum  age_lt75_Sum  age_7584_Sum  age_ge85_Sum  cci_Mean  cci_StdDev
+    1  1             1           1             0             1             0         1           .
+    2  2             1           0             0             1             1         0           .
+    3  3             1           0             1             0             1         0           .
+    4  5             1           1             1             0             1         0           .
+    5  6             1           1             0             1             0         0           .
+

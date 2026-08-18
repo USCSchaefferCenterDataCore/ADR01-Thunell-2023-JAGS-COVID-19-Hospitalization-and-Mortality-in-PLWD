@@ -1,0 +1,83 @@
+COVID any-diagnosis model, PLWD + demographics (synthetic sample)
+
+               The LOGISTIC Procedure               
+                 Model Information                  
+
+Data Set                   WORK.COVIDMODELS_ALL_PRED
+Response Variable          covidany                 
+Number of Response Levels  2                        
+Model                      binary logit             
+Optimization Technique     Fisher's scoring         
+
+Number of Observations Read        40
+Number of Observations Used        40
+
+            Response Profile            
+  Probability modeled is covidany='1'   
+
+Ordered Value  covidany  Total Frequency
+-------------  --------  ---------------
+            1  0                      20
+            2  1                      20
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          60.511
+-2 Log L     32.511
+SC           84.155
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1   -2.9648          1.6834           3.1020      0.0782
+plwd              1    0.8701          1.3413           0.4208      0.5165
+female            1   -0.4218          0.9841           0.1838      0.6682
+age_7584          1    0.0740          0.9567           0.0060      0.9383
+age_ge85          1    0.1018          1.7133           0.0035      0.9526
+dual              1    1.6701          2.2552           0.5485      0.4589
+lis               1   -1.2782          2.4464           0.2730      0.6013
+cci               1    1.2831          0.9701           1.7493      0.1860
+pcths_q2          1   -0.9465          1.6193           0.3416      0.5589
+pcths_q3          1    1.5043          1.8512           0.6603      0.4165
+pcths_q4          1    0.3031          1.3215           0.0526      0.8186
+medinc_q2         1    0.8612          1.5915           0.2928      0.5884
+medinc_q3         1    1.7666          1.2860           1.8873      0.1695
+medinc_q4         1    1.2477          1.6546           0.5686      0.4508
+
+                Odds Ratio Estimates                 
+
+                           95% Wald Confidence Limits
+Effect     Point Estimate                            
+---------  --------------  ------------  ------------
+plwd                2.387         0.172        33.084
+female              0.656         0.095         4.513
+age_7584            1.077         0.165         7.022
+age_ge85            1.107         0.039        31.813
+dual                5.313         0.064       441.494
+lis                 0.279         0.002        33.672
+cci                 3.608         0.539        24.154
+pcths_q2            0.388         0.016         9.274
+pcths_q3            4.501         0.120       169.455
+pcths_q4            1.354         0.102        18.052
+medinc_q2           2.366         0.105        53.537
+medinc_q3           5.851         0.471        72.756
+medinc_q4           3.482         0.136        89.173
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      90.8  Somers' D     0.818
+Percent Discordant       9.0  Gamma         0.820
+Percent Tied             0.2  Tau-a         0.419
+Pairs                    400  c             0.909
+

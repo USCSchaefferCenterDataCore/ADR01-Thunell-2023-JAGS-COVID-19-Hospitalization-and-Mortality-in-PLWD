@@ -1,0 +1,44 @@
+Beneficiary enrollment / dual-eligibility / LIS status (synthetic sample)
+
+                                                   The FREQ Procedure
+
+                                           Cumulative    Cumulative
+enrAB            Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+A: A only                2     16.67            2        16.67
+B: B only                2     16.67            4        33.33
+N: not A or B            1      8.33            5        41.67
+Y: A and B               7     58.33           12       100.00
+
+                                                 Cumulative    Cumulative
+enrHMO                 Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+4: FFS-managed care            2     16.67            2        16.67
+N: not HMO                     8     66.67           10        83.33
+Y: HMO                         2     16.67           12       100.00
+
+                                            Cumulative    Cumulative
+dual              Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+N: not dual               4     33.33            4        33.33
+X: no medicare            3     25.00            7        58.33
+Y: dual                   5     41.67           12       100.00
+
+                                                Cumulative    Cumulative
+dual_stat             Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------
+F: full dual                  2     16.67            2        16.67
+N: not dual                   4     33.33            6        50.00
+O: other dual                 1      8.33            7        58.33
+R: restricted dual            2     16.67            9        75.00
+X: no medicare                3     25.00           12       100.00
+
+                                             Cumulative    Cumulative
+lisind             Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+-: not enr Pt D            1      8.33            1         8.33
+D: dual                    2     16.67            3        25.00
+N: not LIS                 3     25.00            6        50.00
+U: missing                 1      8.33            7        58.33
+X: no medicare             3     25.00           10        83.33
+Y: LIS                     2     16.67           12       100.00

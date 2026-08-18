@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_dementia_dx_format",
+  "source_file": "identify_dementia/demdx.fmt",
+  "source_blob_sha": "a2753e250026430287bbb2ccd33342d18579c7b9",
+  "source_commit": "4ce626f39a415e3379dfc46de3f7e6c895886d22",
+  "notes": "The repo's $demdx PROC FORMAT value list (identify_dementia/demdx.fmt, dementia ICD-9/ICD-10 diagnosis code classification) copied verbatim and inlined into script.sas (the shipped runner has no input/ file upload path, so the repo's %include pattern documented in sample/bene_status.fmt could not be reproduced as-is). Ten synthetic beneficiaries with dementia dx codes drawn from the code ranges listed in this repo's identify_dementia/dementia_dxdt.sas (ccw_dx9/ccw_dx10 macro variables) exercise the format's lookup table end to end."
+}

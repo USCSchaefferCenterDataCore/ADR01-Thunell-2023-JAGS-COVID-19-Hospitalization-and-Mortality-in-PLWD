@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_covariate_means_byrace",
+  "source_file": "analysis/rr_covariate_tables.sas",
+  "source_blob_sha": "a4cfbf2171dc1e4b30f95d9869bda1e96595bda1",
+  "source_commit": "4ce626f39a415e3379dfc46de3f7e6c895886d22",
+  "notes": "PROC MEANS block (where/class/var/output-autoname) copied verbatim from analysis/rr_covariate_tables.sas; the original reads a restricted claims-derived analytic dataset (covid.rr_covidmodelprepany_2020) that only exists inside the project's Data Use Agreement environment and exports to a network xlsx path, so this bundle supplies a 12-row synthetic dataset with the exact variable names the script's VAR statement expects (female, age_lt75/7584/ge85, dual, lis, cc_:, cci, pcths_q1-q4, medinc_q1-q4, race_bg, covidany, plwd) and drops the PROC EXPORT step."
+}

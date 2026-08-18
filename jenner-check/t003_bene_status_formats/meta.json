@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_bene_status_formats",
+  "source_file": "sample/bene_status.fmt",
+  "source_blob_sha": "dfec6cf30e9d967739ac8c81d5c9de5f92abafe9",
+  "source_commit": "4ce626f39a415e3379dfc46de3f7e6c895886d22",
+  "notes": "Five of the CMS/CCW enrollment-status value formats from sample/bene_status.fmt ($diedmo, $enrAB, $enrHMO, $dual, $dualstat, $lis) copied verbatim and inlined into script.sas (no input/ upload path in the shipped runner for the repo's own %include pattern). Twelve synthetic beneficiary-year records using the format's own code vocabulary (Y/N/A/B/F/R/O/X/*/-/U) exercise every value list via PROC FREQ."
+}

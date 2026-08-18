@@ -1,0 +1,32 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.synth_claims
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote work.synth_claims (6 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.coviddx_all
+
+
+NOTE: Read 6 rows from work.synth_claims.
+NOTE: Wrote work.coviddx_all (5 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=work.coviddx_all
+
+NOTE: Read 5 rows from work.coviddx_all.
+NOTE: Wrote work.coviddx_all (5 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=work.coviddx_all
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables
+NOTE: PROC MEANS
+NOTE: Output dataset work.bene_first_coviddx has 3 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=work.bene_first_coviddx
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables

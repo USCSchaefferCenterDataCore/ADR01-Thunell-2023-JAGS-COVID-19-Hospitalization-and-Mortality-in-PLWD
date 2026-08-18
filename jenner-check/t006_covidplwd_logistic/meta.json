@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_covidplwd_logistic",
+  "source_file": "analysis/covidmodels_byrace.sas",
+  "source_blob_sha": "ed07e38ca39fd6ebdbcd1b00a4f570e2a1a09f2e",
+  "source_commit": "4ce626f39a415e3379dfc46de3f7e6c895886d22",
+  "notes": "The paper's primary PROC LOGISTIC MODEL statement (model covidany=plwd female age_7584 age_ge85 dual lis cc_: cci pcths_q2-pcths_q4 medinc_q2-medinc_q4) copied verbatim from analysis/covidmodels_byrace.sas, minus the cc_: chronic-condition indicators (none defined yet in this synthetic sample) and the surrounding %do race_bg=1 to 6 loop / ODS OUTPUT / PROC EXPORT, none of which have anywhere to write in this sandboxed run. 40 synthetic beneficiaries with covidany outcome balance (20/40) and no perfect separation let the model converge and print full parameter estimates and odds ratios, mirroring this repo's own by-race COVID-diagnosis model structure."
+}

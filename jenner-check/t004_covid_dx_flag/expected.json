@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T07:20:00Z",
+  "_captured_run_id": "r_2958f82e052d4b78bd2ee67153a451be",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.synth_claims (6 rows, 6 columns).",
+    "NOTE: Wrote work.coviddx_all (5 rows, 9 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 6 variables",
+    "NOTE: Output dataset work.bene_first_coviddx has 3 observations and 4 variables."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
