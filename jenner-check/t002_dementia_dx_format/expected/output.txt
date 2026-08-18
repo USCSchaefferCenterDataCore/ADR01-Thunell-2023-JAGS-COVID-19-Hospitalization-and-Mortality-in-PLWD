@@ -1,0 +1,29 @@
+Dementia diagnosis category counts (synthetic sample, demdx. format)
+
+                                                   The FREQ Procedure
+
+                                                                      Cumulative    Cumulative
+demdx                                       Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------------------------------
+Senile dementia w/ delirium                         1     10.00            1        10.00
+Vascular dementia, uncomplicated                    1     10.00            2        20.00
+AD                                                  2     20.00            4        40.00
+Picks disease                                       2     20.00            6        60.00
+Dementia w/ lewy bodies                             1     10.00            7        70.00
+Amnesia                                             1     10.00            8        80.00
+Vascular dementia, w/out behav disturbnc            1     10.00            9        90.00
+Age-related cognitive decline                       1     10.00           10       100.00
+Per-beneficiary dementia dx classification (synthetic sample)
+
+  Obs  bene_id                                     demdx
+    1  SYN0001  AD
+    2  SYN0002  Vascular dementia, uncomplicated
+    3  SYN0003  AD
+    4  SYN0004  Vascular dementia, w/out behav disturbnc
+    5  SYN0005  Picks disease
+    6  SYN0006  Senile dementia w/ delirium
+    7  SYN0007  Picks disease
+    8  SYN0008  Age-related cognitive decline
+    9  SYN0009  Dementia w/ lewy bodies
+   10  SYN0010  Amnesia
+

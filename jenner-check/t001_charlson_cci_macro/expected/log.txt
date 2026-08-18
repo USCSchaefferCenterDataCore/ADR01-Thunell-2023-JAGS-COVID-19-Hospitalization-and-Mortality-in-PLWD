@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.synth_claims
+
+
+NOTE: Wrote work.synth_claims (10 rows, 26 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+Charlson Comorbidity Index Macro - ICD10 Codes
+Manitoba Centre for Health Policy, Based on Code from Hude Quan University of Calgary
+Quan et al., Coding Algorithms for Defining Comorbidities
+in ICD-9-CM and ICD-10 Administrative Data, Medical Care:43(11), Nov. 2005 p1130-1139
+Version 1.0e February 23, 2007
+
+NOTE: _Charlson Finished work.cci_groups created
+
+NOTE: Option MPRINT changed to OFF.
+NOTE: Option NOTES changed to NOTES.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=work.cci_groups
+
+NOTE: PROC PRINT completed: 10 observations printed, 13 variables

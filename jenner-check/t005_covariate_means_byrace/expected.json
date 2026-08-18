@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T07:02:00Z",
+  "_captured_run_id": "r_7279c88e4b2244c2a7d007a9c7ec4326",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.rr_covidmodelprepany_2020 (12 rows, 24 columns).",
+    "NOTE: Output dataset work.covariates_2020 has 5 observations and 44 variables.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

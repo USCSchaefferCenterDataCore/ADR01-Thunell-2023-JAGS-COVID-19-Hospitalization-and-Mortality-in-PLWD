@@ -1,0 +1,16 @@
+COVID-flagged claims (synthetic sample, prep/covid_dx.sas logic)
+
+  Obs    bene_id    clm_id        ctyp  clm_typ  clm_thru_dt  year
+    1  S00000001  CL000006  inpatient   1          01MAR2020  2020
+    2  S00000001  CL000001  inpatient   1          15MAR2020  2020
+    3  S00000001  CL000002  outpatient  3          02APR2020  2020
+    4  S00000002  CL000003  snf         2          20MAY2020  2020
+    5  S00000003  CL000005  bcarrier    5          03FEB2020  2020
+
+First COVID diagnosis date per beneficiary (synthetic sample)
+
+  Obs    bene_id  first_coviddx
+    1  S00000001      01MAR2020
+    2  S00000002      20MAY2020
+    3  S00000003      03FEB2020
+

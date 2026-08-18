@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_cc_codes_formatting",
+  "source_file": "prep/get_cc_codes.sas",
+  "source_blob_sha": "c4a72c6e5a1e35a47923e32b67afd410e65c711f",
+  "source_commit": "4ce626f39a415e3379dfc46de3f7e6c895886d22",
+  "notes": "The cc_codes_cmd2 DATA step (BY-group RETAIN/first.-last. code-list accumulation, ICD9DX/ICD9PRCDR/HCPCS code padding rules, CALL SYMPUT) copied verbatim from prep/get_cc_codes.sas. The original reads three CSV lookup tables from a network share that only exist in this project's environment; this bundle supplies 10 rows of publicly documented ICD-9/ICD-10/HCPCS codes for the same six chronic conditions the script filters to (DIABETES, HYPERT, HYPERL, AMI, ATRIALF, STRKETIA) in place of the CSV read, sorted by condition to satisfy the BY-group requirement."
+}

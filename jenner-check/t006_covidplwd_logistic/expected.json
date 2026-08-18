@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T07:07:00Z",
+  "_captured_run_id": "r_e7d0a310d8124aa681c8637d606e5abc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.covidmodels_all_pred (40 rows, 16 columns).",
+    "NOTE: PROC LOGISTIC data=work.covidmodels_all_pred",
+    "NOTE: PROC LOGISTIC completed."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

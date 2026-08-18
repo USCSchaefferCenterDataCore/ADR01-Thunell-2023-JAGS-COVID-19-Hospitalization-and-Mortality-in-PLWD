@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_covid_dx_flag",
+  "source_file": "prep/covid_dx.sas",
+  "source_blob_sha": "84d3986c9e3fc6995af9f18e51f65cf6d56411d2",
+  "source_commit": "4ce626f39a415e3379dfc46de3f7e6c895886d22",
+  "notes": "The diagnosis-array COVID-flagging logic, claim-type recoding, and the closing PROC MEANS min()= first-diagnosis-date step copied verbatim from prep/covid_dx.sas's %getdx macro body. The original loops over restricted CMS RIF claims librefs across five claim types and four years; this bundle supplies six synthetic claims (one per claim type, one with no COVID diagnosis) covering the same claim-type set (inpatient/outpatient/SNF/HHA/carrier) using the script's own %covid_icd10 code list (U07.1, U07.2, B97.29)."
+}

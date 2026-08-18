@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T06:53:00Z",
+  "_captured_run_id": "r_ef9452c046df4aadbdfef7311396af00",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $demdx defined (70 ranges).",
+    "NOTE: Wrote work.synth_dx (10 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

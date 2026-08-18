@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_charlson_cci_macro",
+  "source_file": "sample/cci_icd9_10_macro.sas",
+  "source_blob_sha": "6e802c7b9b3473da3323061f3645228a72423360",
+  "source_commit": "4ce626f39a415e3379dfc46de3f7e6c895886d22",
+  "notes": "The repo's _CharlsonICD macro (Charlson Comorbidity Index classifier, ICD-10, Quan et al. 2005) copied verbatim with no edits; the repo's own trailing comment block shows an example caller but is not executable as committed, so this bundle adds a small caller with 10 synthetic beneficiaries (bene_id SYN0001-SYN0010) whose diagnosis codes are drawn from the ICD-10 ranges the macro itself recognizes, to exercise the CHF/cerebrovascular/diabetes/renal/cancer/dementia classification branches."
+}
